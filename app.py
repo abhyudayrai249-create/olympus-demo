@@ -1,6 +1,3 @@
-# app.py
-# dashboard for the Mars terrain model:  streamlit run app.py
-
 import os
 import numpy as np
 import streamlit as st
@@ -9,14 +6,14 @@ from PIL import Image
 import visualize
 from analyse import load_model, predict, find_hazards, risk_score
 
-# purple and grey: soil, bedrock, sand, big rock
+# colours for soil, bedrock, sand, big rock
 visualize.colors = np.array([[214, 204, 245], [130, 130, 142],
                              [150, 90, 245], [70, 20, 140]], dtype=np.uint8)
 
 st.set_page_config(page_title="Olympus Vision", page_icon="logo.svg", layout="wide")
 
 
-@st.cache_resource      # load the model only once
+@st.cache_resource      
 def get_model():
     return load_model()
 

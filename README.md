@@ -29,3 +29,4 @@ Please cite the AI4Mars paper (Swan et al., CVPR Workshops 2021) if you use the 
 ## How I made this
 I selftaught Python and deep learning. I took assistance from an AI called CLAUDE
 which explained the ideas and helped me structure the project and also fix errors.
+

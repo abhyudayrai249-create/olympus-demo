@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#8b5cf6"
+backgroundColor = "#232329"
+secondaryBackgroundColor = "#3a3a44"
+textColor = "#f4f4f5"
+font = "Outfit:https://fonts.googleapis.com/css2?family=Outfit:wght@200;300"
+
+[client]
+toolbarMode = "minimal"

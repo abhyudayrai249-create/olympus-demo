@@ -92,7 +92,7 @@ Repeating the run 3 setup gave 0.699 instead of 0.71, so small differences can b
 
 ![Training curves for run 4](training_curves.png)
 
-## 9. Test results (expert labels, run 4)
+## 12. Test results (expert labels, run 4)
 | Labels | mIoU | Soil | Bedrock | Sand | Big rock |
 |---|---|---|---|---|---|
 | min3 (all 3 experts agree) | 0.762 | 0.974 | 0.924 | 0.941 | 0.211 |
@@ -106,18 +106,18 @@ so its test result is not a completely fresh one. I chose run 4 using validation
 
 In this picture: tan is soil, grey is bedrock, orange is sand, blue is big rock, black is unlabelled.
 
-## 10. From masks to hazards
+## 13. From masks to hazards
 Sand and big rock regions of at least 100 pixels are flagged.
 Risk score = 0.5 x sand % + 1.0 x big rock %. It is an experiment with weights I did not validate.
 
-## 11. Limitations
+## 14. Limitations
 - **Big rock:** on min3 the model finds 98% of rock pixels, but only 21% of its rock guesses are right.
 - File names come in two styles, so the photo grouping may be uneven. I have not verified it.
 - The same 300 validation photos chose every model, so validation scores are a bit optimistic.
 - Photos are shrunk to 256 x 256, which may hide small rocks.
 - A photo cannot show depth, slope or soil strength.
 
-## 12. What I learned
+## 15. What I learned
 - Look at the data before training.
 - A test can pass for the wrong reason.
 - High accuracy can hide a class the model never finds.
